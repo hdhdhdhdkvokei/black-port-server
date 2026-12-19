@@ -1,0 +1,9 @@
+{
+  "name": "black-port-server",
+  "version": "1.0.0",
+  "description": "BLACK PORT RP — сервер для онлайн-режима",
+  "main": "server.js",
+  "dependencies": {
+    "ws": "^8.14.0"
+  }
+}
